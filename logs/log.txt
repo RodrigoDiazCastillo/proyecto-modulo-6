@@ -1,0 +1,19 @@
+[13-03-2026, 11:06:39 p. m.] Ruta accedida: /
+[13-03-2026, 11:06:39 p. m.] Ruta accedida: /favicon.ico
+[13-03-2026, 11:07:06 p. m.] Ruta accedida: /
+[13-03-2026, 11:07:14 p. m.] Ruta accedida: /
+[13-03-2026, 11:09:31 p. m.] Ruta accedida: /
+
+[13-03-2026, 11:30:43 p. m.] Ruta accedida: /status
+[13-03-2026, 11:30:43 p. m.] Ruta accedida: /favicon.ico
+[13-03-2026, 11:37:04 p. m.] Ruta accedida: /
+[13-03-2026, 11:37:04 p. m.] Ruta accedida: /favicon.ico
+[13-03-2026, 11:37:10 p. m.] Ruta accedida: /status
+[13-03-2026, 11:37:18 p. m.] Ruta accedida: /status
+[13-03-2026, 11:37:39 p. m.] Ruta accedida: /status
+[13-03-2026, 11:40:59 p. m.] Ruta accedida: /
+[13-03-2026, 11:41:00 p. m.] Ruta accedida: /status
+[13-03-2026, 11:42:02 p. m.] Ruta accedida: /
+[13-03-2026, 11:42:03 p. m.] Ruta accedida: /
+[13-03-2026, 11:42:14 p. m.] Ruta accedida: /status
+[13-03-2026, 11:42:16 p. m.] Ruta accedida: /status
